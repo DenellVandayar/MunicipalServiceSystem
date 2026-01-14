@@ -1,0 +1,138 @@
+﻿<Window x:Class="MunicipalServiceApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MunicipalServiceApp"
+        mc:Ignorable="d"
+       
+    Title="Municipal Services" Height="400" Width="500" 
+        WindowStartupLocation="CenterScreen" Background="#f0f4f8">
+
+    <Grid>
+        <!-- Background Gradient -->
+        <Grid.Background>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                <GradientStop Color="#4A90E2" Offset="0.0" />
+                <GradientStop Color="#50E3C2" Offset="1.0" />
+            </LinearGradientBrush>
+        </Grid.Background>
+
+        <Border CornerRadius="20" Background="White" Padding="20" Margin="40">
+            <Border.Effect>
+                <DropShadowEffect Color="Black" BlurRadius="10" ShadowDepth="3" Opacity="0.4"/>
+            </Border.Effect>
+
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Width="300">
+
+                <Image Source="Images/muni.jpg"
+                       Width="100" Height="100"
+                       HorizontalAlignment="Center"
+                       Margin="0 0 0 20"/>
+                
+                <!-- Title -->
+                <TextBlock Text="Municipal Services"
+                           FontSize="28"
+                           FontWeight="Bold"
+                           Foreground="#333"
+                           HorizontalAlignment="Center"
+                           Margin="0 0 0 30" />
+
+                <!-- Active Button (Report Issues) -->
+                <Button Name="btnReportIssue" Content="📝 Report Issues"
+                        Height="45" Margin="0 10"
+                        Background="#4A90E2" Foreground="White"
+                        FontSize="16" FontWeight="SemiBold"
+                        BorderThickness="0" Cursor="Hand">
+                    <Button.Style>
+                        <Style TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+                            <Setter Property="Template">
+                                <Setter.Value>
+                                    <ControlTemplate TargetType="Button">
+                                        <Border Background="{TemplateBinding Background}" 
+                                                CornerRadius="10"
+                                                Padding="10"
+                                                SnapsToDevicePixels="True">
+                                            <ContentPresenter HorizontalAlignment="Center"
+                                                              VerticalAlignment="Center"/>
+                                        </Border>
+                                        <ControlTemplate.Triggers>
+                                            <!-- Hover Effect -->
+                                            <Trigger Property="IsMouseOver" Value="True">
+                                                <Setter Property="Background" Value="#357ABD"/>
+                                            </Trigger>
+                                        </ControlTemplate.Triggers>
+                                    </ControlTemplate>
+                                </Setter.Value>
+                            </Setter>
+                        </Style>
+                    </Button.Style>
+                </Button>
+
+                <!-- Disabled Button (Events) -->
+                <Button Name="btnEvents" Content="📢 Local Events &amp; Announcements"
+        Height="45" Margin="0 10"
+        Background="#4A90E2" Foreground="White"
+        FontSize="16" FontWeight="SemiBold"
+        BorderThickness="0" Cursor="Hand">
+                    <Button.Style>
+                        <Style TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+                            <Setter Property="Template">
+                                <Setter.Value>
+                                    <ControlTemplate TargetType="Button">
+                                        <Border Background="{TemplateBinding Background}" 
+                                CornerRadius="10"
+                                Padding="10"
+                                SnapsToDevicePixels="True">
+                                            <ContentPresenter HorizontalAlignment="Center"
+                                              VerticalAlignment="Center"/>
+                                        </Border>
+                                        <ControlTemplate.Triggers>
+                                            <!-- Hover Effect -->
+                                            <Trigger Property="IsMouseOver" Value="True">
+                                                <Setter Property="Background" Value="#357ABD"/>
+                                            </Trigger>
+                                        </ControlTemplate.Triggers>
+                                    </ControlTemplate>
+                                </Setter.Value>
+                            </Setter>
+                        </Style>
+                    </Button.Style>
+                </Button>
+
+
+                <!-- Disabled Button (Status) -->
+                <Button Name="btnStatus" Content="📊 Service Request Status"
+        Height="45" Margin="0 10"
+        Background="#4A90E2" Foreground="White"
+        FontSize="16" FontWeight="SemiBold"
+        BorderThickness="0" Cursor="Hand">
+                    <Button.Style>
+                        <Style TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+                            <Setter Property="Template">
+                                <Setter.Value>
+                                    <ControlTemplate TargetType="Button">
+                                        <Border Background="{TemplateBinding Background}" 
+                                CornerRadius="10"
+                                Padding="10"
+                                SnapsToDevicePixels="True">
+                                            <ContentPresenter HorizontalAlignment="Center"
+                                              VerticalAlignment="Center"/>
+                                        </Border>
+                                        <ControlTemplate.Triggers>
+                                            <!-- Hover Effect -->
+                                            <Trigger Property="IsMouseOver" Value="True">
+                                                <Setter Property="Background" Value="#357ABD"/>
+                                            </Trigger>
+                                        </ControlTemplate.Triggers>
+                                    </ControlTemplate>
+                                </Setter.Value>
+                            </Setter>
+                        </Style>
+                    </Button.Style>
+                </Button>
+
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
